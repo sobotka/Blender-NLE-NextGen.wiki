@@ -1,1 +1,11 @@
 A collection of thoughts regarding the current state of the VSE and musings regarding potential directions for the future.
+
+= Cons of Current VSE Implementation =
+* Suffering from an identity crisis. Is it an online editor? Is it an offline editor?
+** Have there been any successful online editors? Avid and Final Cut Pro only form a small portion of a larger ecosystem that is rounded out by software such as Nuke, Houdini, ProTools, etc.
+** Have there been any grass root success stories from less commercial companies that have succeeded?
+* Lack of reuse of quality imaging components that are largely found within the compositor.
+* Lack of ability to get edited blueprints out of the VSE and into the compositor for grading, finishing, titling, tracking, visual effects work, etc.
+* Slippage and sync with certain codecs. Again tied to above identity crisis. Could a more sound baseline codec be harnessed to avoid sync and slippage?
+* Interchange with other applications. Currently impossible.
+* Despite having a File Browser editor space, interaction with clips is limited. Suggestions of media bins and like discussions pose deeper bodies of work.
