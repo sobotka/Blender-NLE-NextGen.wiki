@@ -9,3 +9,9 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 * Slippage and sync with certain codecs. Again tied to above identity crisis. Could a more sound baseline codec be harnessed to avoid sync and slippage?
 * Interchange with other applications. Currently impossible.
 * Despite having a File Browser editor space, interaction with clips is limited. Suggestions of media bins and like discussions pose deeper bodies of work.
+
+= Links =
+[[http://documentation.apple.com/en/finalcutpro/usermanual/index.html#chapter=91%26section=1%26tasks=true Apple's discussion of offline versus online editing.]]
+[[http://en.wikipedia.org/wiki/Offline_editing | Wikipedia's Offline Editing Page]]
+[[http://documentation.apple.com/en/finalcutstudio/workflows/index.html#chapter=1%26section=1%26tasks=true Apple's breakdown of the post production process.]]
+[[http://digitalfilms.wordpress.com/2012/02/18/a-red-post-production-workflow/ An example post production pipeline.]]
