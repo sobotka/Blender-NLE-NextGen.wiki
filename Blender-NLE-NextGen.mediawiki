@@ -1,6 +1,14 @@
 A collection of thoughts regarding the current state of the VSE and musings regarding potential directions for the future.
 
+= Pros of Current VSE Implementation =
+* Actually works. About best in breed of open source editing options.
+* Has solid output to 32 bit linear EXR.
+* Solid animation integration with FCurves and like details.
+** Many elements are available for animation.
+* Decent drag and drop shuffling of strips with multi layer / channel support for creative manipulations.
+
 = Cons of Current VSE Implementation =
+* Conventional editing paradigms missing such as in out point selection and ripple, roll, etc. edits.
 * Suffering from an identity crisis. Is it an online editor? Is it an offline editor?
 ** Have there been any successful online editors? Avid and Final Cut Pro only form a small portion of a larger ecosystem that is rounded out by software such as Nuke, Houdini, ProTools, etc.
 ** Have there been any grass root success stories from less commercial companies that have succeeded?
