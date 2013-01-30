@@ -2,9 +2,10 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 
 = Pros of Current VSE Implementation =
 * Actually works. About best in breed of open source editing options.
-* Has solid output to 32 bit linear EXR.
-* Solid animation integration with FCurves and like details.
-** Many elements are available for animation.
+* Has solid output to 32 bit linear EXR from a large breadth of industrial formats.
+* Has solid input from DPX and EXR. Easily proxied for editing upon.
+* Solid animation integration with FCurves and like details for blocking in effects, transitions, and other elements.
+** Many values are exposed for animation, with a potentially complex approach for layering modifications to the animation curves.
 * Decent drag and drop shuffling of strips with multi layer / channel support for creative manipulations.
 
 = Cons of Current VSE Implementation =
@@ -12,11 +13,17 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 * Suffering from an identity crisis. Is it an online editor? Is it an offline editor?
 ** Have there been any successful online editors? Avid and Final Cut Pro only form a small portion of a larger ecosystem that is rounded out by software such as Nuke, Houdini, ProTools, etc.
 ** Have there been any grass root success stories from less commercial companies that have succeeded?
-* Lack of reuse of quality imaging components that are largely found within the compositor.
-* Lack of ability to get edited blueprints out of the VSE and into the compositor for grading, finishing, titling, tracking, visual effects work, etc.
+** Is the inherent strength of an online system, the ability to edit swiftly and make creative decisions based on timing, dissolved when such a tool attempts to reach for larger influence?
+* Lack of reuse of quality imaging components that are largely found within the compositor. The division between the need for performance for real-time preview using unsigned bytes versus the need for quality via thirty two bit float is a deep divide.
+* Lack of ability to get edited blueprints out of the VSE and into the compositor for grading, finishing, titling, tracking, visual effects work, etc. See interchange subject in adjacent wiki space.
 * Slippage and sync with certain codecs. Again tied to above identity crisis. Could a more sound baseline codec be harnessed to avoid sync and slippage?
 * Interchange with other applications. Currently impossible.
 * Despite having a File Browser editor space, interaction with clips is limited. Suggestions of media bins and like discussions pose deeper bodies of work.
+
+= The Great Debate: Offline versus Online =
+It is the firmest belief that Blender's current design scope is targeting sophisticated animation, motion, and graphics work. Where extended effort and quality are desired, offline systems provide the greatest fluidity level for interactions. Edit on work prints, and perform the heavy lifting on pristine archive deep bit depth frames.
+
+An entirely online-system is also not without merits, but is likely beyond the design direction Blender is evolving in. Newsrooms and in-the-field news types might find an offline system cumbersome, where speed to output is a critical factor. Further, the needs of such creators are vastly more limited with regard to deep images and complex visual needs.
 
 = Links =
 Many of the more solid links to post production pipelines has apparently been lost to bitrot. If anyone has some, please contribute them.
