@@ -88,15 +88,15 @@ By defining the role clearly, certain design decisions become answered without a
 * Speed up artist workflow in clearly outlining the role of the VSE in a larger pipeline view.
 * Clearly divide between process needs. VSE NextGen could expand to encompass some of the grading needs, as the per shot format works exceptionally well for such a need, or interface with a custom grading view.
 
-= Common Rules of Thumb =
+= How does committing to an offline system aid an artist? =
 A gathering of tidbits that relate to some general rules of thumb in post production.
-* Avoid tampering with archival frames unless absolutely required.
-** Does a codec mangle your data? How?
-** Does a file format mangle your data?
-** Is control and integrity of the data maintained at all times?
-* When touching archival frames, try to do so in a fashion that is as least invasive as possible.
-* Avoid heavy lifting until required.
-** Considering that a typical feature may have 1300-1500 shots, the original sum of shots is much greater. Processing every single piece of footage using heavy lifting tools is redundant effort given that the vast majority will end up on the cutting floor.
+* Avoid tampering with archival frames unless absolutely required. Offline systems preserve archival renders or frames at maximum quality.
+** Does a codec mangle your data? How? Offline systems prevent codec mangling.
+** Does a file format mangle your data? Offline systems prevent file mangling.
+** Is control and integrity of the data maintained at all times? Knowing that a file is untouched asserts integrity.
+* When touching archival frames, try to do so in a fashion that is as least invasive as possible. An offline system preserves this tenet in that an artist is acutely aware when they are working on the raw frames.
+* Avoid heavy lifting until required. An offline system avoids wasted effort in that the heavy data archival frames are only rendered or ingested after commitment from the editorial.
+** Considering that a typical feature may have 1300-1500 shots, the original sum of shots is much greater. Processing every single piece of footage using heavy lifting tools is redundant effort given that the vast majority will end up on the cutting floor. Offline systems observe this and avoid waste.
 ** To this end, an offline system allows an editor to rapidly get to cutting and skip dealing with raw formats, bit depth, etc. until picture lock and pushing along the pipeline. Minor deviations may occur of course, but this doesn't impact the great savings of time and processing.
 
 = Links =
