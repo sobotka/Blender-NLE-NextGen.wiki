@@ -55,6 +55,7 @@ There are common needs within these scenarios.
 * Rapid evaluation of edits via a traditional offline proxied system.
 
 = The Great Debate: Offline versus Online =
+
 It is the firmest belief that Blender's current design scope is targeting sophisticated animation, motion, and graphics work. Where extended effort and quality are desired, offline systems provide the greatest fluidity level for interactions. Edit on work prints, and perform the heavy lifting on pristine archive deep bit depth frames.
 <br><br>
 An entirely online-system is also not without merits, but is likely beyond the design direction Blender is evolving in. Newsrooms and in-the-field news types might find an offline system cumbersome, where speed to output is a critical factor. Further, the needs of such creators are vastly more limited with regard to deep images and complex visual needs.
@@ -72,9 +73,14 @@ An entirely online-system is also not without merits, but is likely beyond the d
 ** Maintaining a scene referred linear model is of huge value for quality, including proper color mixing which is a vital aspect of dissolves and fades, in addition to all visual effects work. To balance speed for editing versus quality, how are online systems handling this transition? Is your data a no-operation between the states?
 
 = How does locating identity help the VSE? =
-By defining the role clearly, certain design decisions become answered without any sort of flame war or diatribes on mailing lists or forums:
-* Visual effects in the VSE would be limited to only being of sufficient quality to pass along the emotional needs and, in terms of data, block in some loose curves to start post production work on. Effectively rendering effects in the VSE moot.
-* Limit the scope of the VSE effects to the key editing needs such as dissolves, fades, hard cuts. Blocking in of CGI elements via polygons and other such loose forms might be seen as viable.
+By defining the role clearly, certain design decisions become answered without any sort of flame war or diatribes on mailing lists or forums.
+* Visual effects in the VSE would be limited to only being of sufficient quality to pass along the editorial needs and, in terms of data, block in some loose curves to start post production work on. Effectively rendering effects in the VSE moot.
+** Support for one light grades.
+** Support for fades, cuts, and dissolves.
+** Support for rough and quick text overlays indicating missing slugs, actions, or descriptive text at offline quality levels.
+** Support for interactive and swift blocking of polygons, shapes, or images to communicate visual effects, animation points, or other needs briskly.
+** Support for the basic canned types in CMX3600 or FCPXML.
+
 * Limit the scope of the VSE input codecs issues. Insist on an internal and stable codec for ingestion. Community could extend the input path via simple scripts harnessing FFMPEG, LibAV, or customized needs.
 * Limits the scope of VSE output codec issues. Insist on a few clearly defined and historically accepted formats. Where DPX is likely, the ability to output to standard historical codecs can focus limited developer resources to further flesh out these formats with solid granularity. Targets might include DNxHD and ProRes.
 * Focus on key needs with regards to interchanges such as timecode and basic format support such as CMX3600 for input and output.
