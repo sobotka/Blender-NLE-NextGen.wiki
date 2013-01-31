@@ -101,7 +101,7 @@ A gathering of tidbits that relate to some general rules of thumb in post produc
 
 = Links =
 Many of the more solid links to post production pipelines has apparently been lost to bitrot. If anyone has some, please contribute them.
-* [http://cinematiccolor.com] Jeremy Selan's original document that became a Visual Effects Society endorsed exploration of cinematic color.]
+* [http://cinematiccolor.com Jeremy Selan's original document that became a Visual Effects Society endorsed exploration of cinematic color.]
 * [http://documentation.apple.com/en/finalcutpro/usermanual/index.html#chapter=91%26section=1%26tasks=true Apple's discussion of offline versus online editing.]
 * [http://en.wikipedia.org/wiki/Offline_editing Wikipedia's Offline Editing Page]
 * [http://documentation.apple.com/en/finalcutstudio/workflows/index.html#chapter=1%26section=1%26tasks=true Apple's breakdown of the post production process.]
