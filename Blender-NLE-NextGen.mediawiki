@@ -1,15 +1,21 @@
 A collection of thoughts regarding the current state of the VSE and musings regarding potential directions for the future.
 
 = Pros of Current VSE Implementation =
-* Actually works. About best in breed of open source editing options.
-* Has solid output to 32 bit linear EXR from a large breadth of industrial formats.
-* Has solid input from DPX and EXR. Easily proxied for editing upon.
+* Actually works. About best in breed of open source editing options. By "works":
+** One can perform an assembly, rough cut, and work to a final cut all on proxies. With a flip, masters can be generated in applicable formats such as 32 bit EXRs and post production work can commence.
+** Decent stability assuming codec woes are avoided.
+* Has a solid 75% support of EXR. 60% DPX. Minor missing details include metadata support and like minors. DPX could use customization of transfer curve variables etc.
 * Solid animation integration with FCurves and like details for blocking in effects, transitions, and other elements.
 ** Many values are exposed for animation, with a potentially complex approach for layering modifications to the animation curves.
+** FCurves are copy / pasteable which helps for transferring a blocked in effect for reassembly.
 * Decent drag and drop shuffling of strips with multi layer / channel support for creative manipulations.
+** Very creative for experimenting with edits.
+** Rapid table-top styled creativity for shuffling strips around and experimenting.
 
 = Cons of Current VSE Implementation =
 * Conventional editing paradigms missing such as in out point selection and ripple, roll, etc. edits. Tied deeply with the architecture of a singular play head.
+** May clash with above table-top style of design pattern. Research needed here.
+** Some interface elements can be obfuscated or behave in unexpected ways. These would seem minor changes.
 * Suffering from an identity crisis. Is it an online editor? Is it an offline editor?
 ** Have there been any successful online editors? Avid and Final Cut Pro only form a small portion of a larger ecosystem that is rounded out by software such as Nuke, Houdini, ProTools, etc.
 ** Have there been any grass root success stories from less commercial companies that have succeeded?
@@ -24,9 +30,33 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 It is the firmest belief that Blender's current design scope is targeting sophisticated animation, motion, and graphics work. Where extended effort and quality are desired, offline systems provide the greatest fluidity level for interactions. Edit on work prints, and perform the heavy lifting on pristine archive deep bit depth frames.
 <br><br>
 An entirely online-system is also not without merits, but is likely beyond the design direction Blender is evolving in. Newsrooms and in-the-field news types might find an offline system cumbersome, where speed to output is a critical factor. Further, the needs of such creators are vastly more limited with regard to deep images and complex visual needs.
+<br><br>
+* Hardware never catches up. Just when hardware becomes acceptable for GenerationA needs, GenerationB needs have evolved. A concrete example in visual effects might be deep compositing. Just as 32 bit float processing has become a solid reality, talks of deeper bit depths or additional channels have entered into view.
+* GPUs have improved significantly, and yet there has been zero uptake in many pipelines. Why?
+** Often bit depths are limited.
+** Often chipsets are implemented differently. If you render frames on a render farm, even the slightest change between frames is detectable, let alone concurrent frame rendering across machines / chips.
+** The bleeding edge of quality such as tetrahedral interpolation in OpenColorIO only currently runs on CPU.
+** OpenCL is an interesting point here as compared against traditional GPU renderings, as it permits the ability to run code on top of the iron. That said, low level rounding differences or like architectural decisions would need to be tested.
+* Canned effects. The all-in-one systems rely on plugins and other more high level approaches. Not only does this lead to a deluge of repeated looks and effects, this is also limiting to a creator.
+** Nodal compositing swept in and won't likely be leaving soon. It allows the artist to control, with great granularity and quality, the nature of effects and post production work.
+** To expand an all-in-one online system to meet such a need often requires a vast reworking of architecture.
+* Scene-referred linear models versus display-referred and display-linear models.
+** Maintaining a scene referred linear model is of huge value for quality, including proper color mixing which is a vital aspect of dissolves and fades, in addition to all visual effects work. To balance speed for editing versus quality, how are online systems handling this transition? Is your data a no-operation between the states?
+
+= Common Rules of Thumb =
+A gathering of tidbits that relate to some general rules of thumb in post production.
+* Do <i>not</i> touch  your archival frames unless you absolutely must.
+** Does a codec mangle your data? How?
+** Does a file format mangle your data?
+** Are you in control of your data at all times?
+* When touching archival frames, try to do so in a fashion that is as least invasive as possible.
+* Avoid heavy lifting until you must.
+** Considering that a typical feature may have 1300-1500 shots, the original sum of shots is much greater. Processing every single piece of footage using heavy lifting tools is redundant effort given that the vast majority will end up on the cutting floor.
+** To this end, an offline system allows an editor to rapidly get to cutting and skip dealing with raw formats, bit depth, etc. until they picture lock and move along the pipeline. Minor deviations may occur of course, but this doesn't impact the great savings of time and processing.
 
 = Links =
 Many of the more solid links to post production pipelines has apparently been lost to bitrot. If anyone has some, please contribute them.
+* [http://cinematiccolor.com] Jeremy Selan's original document that became a Visual Effects Society endorsed exploration of cinematic color.]
 * [http://documentation.apple.com/en/finalcutpro/usermanual/index.html#chapter=91%26section=1%26tasks=true Apple's discussion of offline versus online editing.]
 * [http://en.wikipedia.org/wiki/Offline_editing Wikipedia's Offline Editing Page]
 * [http://documentation.apple.com/en/finalcutstudio/workflows/index.html#chapter=1%26section=1%26tasks=true Apple's breakdown of the post production process.]
