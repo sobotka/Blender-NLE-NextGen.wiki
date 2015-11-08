@@ -12,10 +12,12 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 
 ## Treats Frames as First Class Citizens
 * Series of still frames are treated as first class citizens, allowing for scrubbing of various still image formats.
+
 ## Splines and Animation
 * Solid animation integration with FCurves and like details for blocking in effects, transitions, and other elements.
  * Many values are exposed for animation, with a potentially complex approach for layering modifications to the animation curves.
  * FCurves are copy / pasteable which helps for transferring a blocked in effect for reassembly.
+
 ## Creative Design
 * Decent drag and drop shuffling of strips with multi layer / channel support for creative manipulations.
  * Very creative for experimenting with edits.
@@ -26,27 +28,32 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 * Conventional editing paradigms missing such as in out point selection and ripple, roll, etc. edits. Tied deeply with the architecture of a singular play head.
  * May clash with above table-top style of design pattern. Research needed here.
  * Some interface elements can be obfuscated or behave in unexpected ways. These would seem minor changes.
+
 ## Offline or Online?
 * Suffering from an identity crisis. Is it an online editor? Is it an offline editor?
  * Have there been any successful online editors? Avid and Final Cut Pro only form a small portion of a larger ecosystem that is rounded out by software such as Nuke, Houdini, ProTools, etc.
  * Have there been any grass root success stories from less commercial companies that have succeeded?
  * Is the inherent strength of an online system, the ability to edit swiftly and make creative decisions based on timing, dissolved when such a tool attempts to reach for larger influence? Have-cake-and-eat-it-too naivety.
  * The idea of an always-online NLE is rooted in the misguided assumption that computing power will eventually catch up. However, [Blinn's Law holds fast](https://nevalalee.wordpress.com/2011/08/09/blinns-law-and-the-paradox-of-efficiency/).
+
 ## Forked Code Paths
 * Lack of reuse of quality imaging components that are largely found within the compositor. The division between the need for performance for real-time preview using unsigned bytes versus the need for quality via thirty two bit float is a deep divide.
  * Code for the VSE needs to be custom coded for the lesser quality unsigned char representation in many cases. Stems from identity crisis above.
+
 ## Lack of Interchange
 * Lack of ability to get edited blueprints out of the VSE and into the compositor for audio work, grading, finishing, titling, tracking, visual effects work, etc. See interchange subject in adjacent wiki space.
  * Likely stems from identity crisis.
  * Interchange with other applications. Currently cumbersome at the frame level, and impossible at an abstraction above that, for example, per shot grading in an external application.
+
 ## Lack of SMPTE Timecode
 * The ability to sync off camera audio for cutting is made more cumbersome without timecode, even as a stand alone editor.
  * Huge need for timecode if interchange is considered.
  * Timecode is ''not'' complex, but merely a minor bump of effort in the greater picture.
  * [LibTLC appears to be robust enough to handle this](https://github.com/x42/libltc).
+
 ## Mixed Bag of Codec Issues (FFMPEG)
 * Slippage and sync with certain codecs. Nothing to do with Blender, but more the larger picture of complexity of codecs and FFMPEG.
-** Again tied to above identity crisis. A baseline codec be could be enforced to avoid sync and slippage at a cost of an 'import' phase.
+ * Again tied to above identity crisis. A baseline codec be could be enforced to avoid sync and slippage at a cost of an 'import' phase.
 * Despite having a File Browser editor space, interaction with clips is limited. Suggestions of media bins and like discussions pose deeper bodies of work.
 
 # What is the VSE?
@@ -60,11 +67,10 @@ There are common needs within these scenarios.
 * Rapid evaluation of edits via a traditional offline proxied system.
 
 # The Great Debate: Offline versus Online
-
 It is the firmest belief that Blender's current design scope is targeting sophisticated animation, motion, and graphics work. Where extended effort and quality are desired, offline systems provide the greatest fluidity level for interactions. Edit on work prints, and perform the heavy lifting on pristine archive deep bit depth frames.
-<br><br>
+
 An entirely online-system is also not without merits, but is likely beyond the design direction Blender is evolving in. Newsrooms and in-the-field news types might find an offline system cumbersome, where speed to output is a critical factor. Further, the needs of such creators are vastly more limited with regard to deep images and complex visual needs.
-<br><br>
+
 * Hardware never catches up. Just when hardware becomes acceptable for GenerationA needs, GenerationB needs have evolved. A concrete example in visual effects might be deep compositing. Just as 32 bit float processing has become a solid reality, talks of deeper bit depths or additional channels have entered into view.
 * GPUs have improved significantly, and yet there has been zero uptake in many pipelines. Why?
  * Often bit depths are limited.
@@ -85,7 +91,6 @@ By defining the role clearly, certain design decisions become answered without a
  * Support for rough and quick text overlays indicating missing slugs, actions, or descriptive text at offline quality levels.
  * Support for interactive and swift blocking of polygons, shapes, or images to communicate visual effects, animation points, or other needs briskly.
  * Support for the basic canned types in CMX3600 or FCPXML.
-
 * Limit the scope of the VSE input codecs issues. Insist on an internal and stable codec for ingestion. Community could extend the input path via simple scripts harnessing FFMPEG, LibAV, or customized needs.
 * Limits the scope of VSE output codec issues. Insist on a few clearly defined and historically accepted formats. Where DPX is likely, the ability to output to standard historical codecs can focus limited developer resources to further flesh out these formats with solid granularity. Targets might include DNxHD and ProRes.
 * Focus on key needs with regards to interchanges such as timecode and basic format support such as CMX3600 for input and output.
