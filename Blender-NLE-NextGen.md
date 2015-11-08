@@ -76,7 +76,7 @@ An entirely online-system is also not without merits, but is likely beyond the d
 * Scene-referred linear models versus display-referred and display-linear models.
 ** Maintaining a scene referred linear model is of huge value for quality, including proper color mixing which is a vital aspect of dissolves and fades, in addition to all visual effects work. To balance speed for editing versus quality, how are online systems handling this transition? Is your data a no-operation between the states?
 
-= How does locating identity help the VSE? =
+# How does locating identity help the VSE?
 By defining the role clearly, certain design decisions become answered without any sort of flame war or diatribes on mailing lists or forums.
 * Visual effects in the VSE would be limited to only being of sufficient quality to pass along the editorial needs and, in terms of data, block in some loose curves to start post production work on. Effectively rendering effects in the VSE moot.
 ** Support for one light grades.
@@ -92,7 +92,7 @@ By defining the role clearly, certain design decisions become answered without a
 * Speed up artist workflow in clearly outlining the role of the VSE in a larger pipeline view.
 * Clearly divide between process needs. VSE NextGen could expand to encompass some of the grading needs, as the per shot format works exceptionally well for such a need, or interface with a custom grading view.
 
-= How does committing to an offline system aid an artist? =
+# How does committing to an offline system aid an artist?
 A gathering of tidbits that relate to some general rules of thumb in post production.
 * Avoid tampering with archival frames unless absolutely required. Offline systems preserve archival renders or frames at maximum quality.
 ** Does a codec mangle your data? How? Offline systems prevent codec mangling.
@@ -103,7 +103,7 @@ A gathering of tidbits that relate to some general rules of thumb in post produc
 ** Considering that a typical feature may have 1300-1500 shots, the original sum of shots is much greater. Processing every single piece of footage using heavy lifting tools is redundant effort given that the vast majority will end up on the cutting floor. Offline systems observe this and avoid waste.
 ** To this end, an offline system allows an editor to rapidly get to cutting and skip dealing with raw formats, bit depth, etc. until picture lock and pushing along the pipeline. Minor deviations may occur of course, but this doesn't impact the great savings of time and processing.
 
-= Links =
+# Links
 Many of the more solid links to post production pipelines has apparently been lost to bitrot. If anyone has some, please contribute them.
 * [http://cinematiccolor.com Jeremy Selan's original document that became a Visual Effects Society endorsed exploration of cinematic color.]
 * [http://documentation.apple.com/en/finalcutpro/usermanual/index.html#chapter=91%26section=1%26tasks=true Apple's discussion of offline versus online editing.]
