@@ -1,52 +1,54 @@
 A collection of thoughts regarding the current state of the VSE and musings regarding potential directions for the future.
 
-= Pros of Current VSE Implementation =
-== It Works ==
+# Pros of Current VSE Implementation
+
+## It Works
+
 * Actually works in a small production environment. About best in breed of open source editing options. By "works":
 ** One can perform an assembly, rough cut, and work to a final cut all on proxies. With a flip, masters can be generated in applicable formats such as 32 bit EXRs and post production work can commence.
 ** Decent stability assuming codec woes are avoided.
-== Industrial File Format Support ==
+## Industrial File Format Support
 * Has a solid 75% support of EXR. 60% DPX. Minor missing details include metadata support and like minors. DPX could use customization of transfer curve variables etc.
-== Treats Frames as First Class Citizens ==
+## Treats Frames as First Class Citizens
 * Series of still frames are treated as first class citizens, allowing for scrubbing of various still image formats.
-== Splines and Animation ==
+## Splines and Animation
 * Solid animation integration with FCurves and like details for blocking in effects, transitions, and other elements.
 ** Many values are exposed for animation, with a potentially complex approach for layering modifications to the animation curves.
 ** FCurves are copy / pasteable which helps for transferring a blocked in effect for reassembly.
-== Creative Design ==
+## Creative Design
 * Decent drag and drop shuffling of strips with multi layer / channel support for creative manipulations.
 ** Very creative for experimenting with edits.
 ** Rapid table-top styled creativity for shuffling strips around and experimenting.
 
-= Cons of Current VSE Implementation =
-== Historical Conventions ==
+# Cons of Current VSE Implementation
+## Historical Conventions
 * Conventional editing paradigms missing such as in out point selection and ripple, roll, etc. edits. Tied deeply with the architecture of a singular play head.
 ** May clash with above table-top style of design pattern. Research needed here.
 ** Some interface elements can be obfuscated or behave in unexpected ways. These would seem minor changes.
-== Offline or Online? ==
+## Offline or Online?
 * Suffering from an identity crisis. Is it an online editor? Is it an offline editor?
 ** Have there been any successful online editors? Avid and Final Cut Pro only form a small portion of a larger ecosystem that is rounded out by software such as Nuke, Houdini, ProTools, etc.
 ** Have there been any grass root success stories from less commercial companies that have succeeded?
 ** Is the inherent strength of an online system, the ability to edit swiftly and make creative decisions based on timing, dissolved when such a tool attempts to reach for larger influence? Have-cake-and-eat-it-too naivety.
 ** The idea of an always-online NLE is rooted in the misguided assumption that computing power will eventually catch up. However, [Blinn's Law holds fast](https://nevalalee.wordpress.com/2011/08/09/blinns-law-and-the-paradox-of-efficiency/).
-== Forked Code Paths ==
+## Forked Code Paths
 * Lack of reuse of quality imaging components that are largely found within the compositor. The division between the need for performance for real-time preview using unsigned bytes versus the need for quality via thirty two bit float is a deep divide.
 ** Code for the VSE needs to be custom coded for the lesser quality unsigned char representation in many cases. Stems from identity crisis above.
-== Lack of Interchange ==
+## Lack of Interchange
 * Lack of ability to get edited blueprints out of the VSE and into the compositor for audio work, grading, finishing, titling, tracking, visual effects work, etc. See interchange subject in adjacent wiki space.
 ** Likely stems from identity crisis.
 ** Interchange with other applications. Currently cumbersome at the frame level, and impossible at an abstraction above that, for example, per shot grading in an external application.
-== Lack of SMPTE Timecode ==
+## Lack of SMPTE Timecode
 * The ability to sync off camera audio for cutting is made more cumbersome without timecode, even as a stand alone editor.
 ** Huge need for timecode if interchange is considered.
 ** Timecode is ''not'' complex, but merely a minor bump of effort in the greater picture.
 ** [LibTLC appears to be robust enough to handle this](https://github.com/x42/libltc).
-== Mixed Bag of Codec Issues (FFMPEG) ==
+## Mixed Bag of Codec Issues (FFMPEG)
 * Slippage and sync with certain codecs. Nothing to do with Blender, but more the larger picture of complexity of codecs and FFMPEG.
 ** Again tied to above identity crisis. A baseline codec be could be enforced to avoid sync and slippage at a cost of an 'import' phase.
 * Despite having a File Browser editor space, interaction with clips is limited. Suggestions of media bins and like discussions pose deeper bodies of work.
 
-= What is the VSE? =
+# What is the VSE?
 It would be a dire crime to force an application to be something that it is not. So what is the VSE in relationship to the projects it contributed to?
 * Big Buck Bunny and Sintel are examples of a traditional 3D animation package.
 * Tears of Steel is an example of a motion picture visual effects project.
@@ -56,7 +58,7 @@ There are common needs within these scenarios.
 * Audio syncing and development in external applications.
 * Rapid evaluation of edits via a traditional offline proxied system.
 
-= The Great Debate: Offline versus Online =
+# The Great Debate: Offline versus Online
 
 It is the firmest belief that Blender's current design scope is targeting sophisticated animation, motion, and graphics work. Where extended effort and quality are desired, offline systems provide the greatest fluidity level for interactions. Edit on work prints, and perform the heavy lifting on pristine archive deep bit depth frames.
 <br><br>
