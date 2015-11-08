@@ -112,8 +112,8 @@ A gathering of tidbits that relate to some general rules of thumb in post produc
 
 # Links
 Many of the more solid links to post production pipelines has apparently been lost to bitrot. If anyone has some, please contribute them.
-* [http://cinematiccolor.com Jeremy Selan's original document that became a Visual Effects Society endorsed exploration of cinematic color.]
-* [http://documentation.apple.com/en/finalcutpro/usermanual/index.html#chapter=91%26section=1%26tasks=true Apple's discussion of offline versus online editing.]
-* [http://en.wikipedia.org/wiki/Offline_editing Wikipedia's Offline Editing Page]
-* [http://documentation.apple.com/en/finalcutstudio/workflows/index.html#chapter=1%26section=1%26tasks=true Apple's breakdown of the post production process.]
-* [http://www.creativeplanetnetwork.com/dv/news/round-trip-workflows-post-workflows-and-final-cut-pro-x/18114 A solid breakdown of round tripping between a grading application and an NLE.]
+* [Jeremy Selan's original document that became a Visual Effects Society endorsed exploration of cinematic color.](http://cinematiccolor.com)
+* [Apple's discussion of offline versus online editing.](http://documentation.apple.com/en/finalcutpro/usermanual/index.html#chapter=91%26section=1%26tasks=true)
+* [Wikipedia's Offline Editing Page](http://en.wikipedia.org/wiki/Offline_editing)
+* [Apple's breakdown of the post production process.](http://documentation.apple.com/en/finalcutstudio/workflows/index.html#chapter=1%26section=1%26tasks=true)
+* [A solid breakdown of round tripping between a grading application and an NLE.](http://www.creativeplanetnetwork.com/dv/news/round-trip-workflows-post-workflows-and-final-cut-pro-x/18114)
