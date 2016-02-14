@@ -97,7 +97,7 @@ By defining the role clearly, certain design decisions become answered without a
 * Focus on key needs with regards to interchanges such as timecode and basic format support such as CMX3600 for input and output.
 * Clear design goals dismiss flame wars that tap energy.
 * Speed up artist workflow in clearly outlining the role of the VSE in a larger pipeline view.
-* Clearly divide between process needs. VSE NextGen could expand to encompass some of the grading needs, as the per shot format works exceptionally well for such a need, or interface with a custom nodal grading view takes onto the nodal view.
+* Clearly divide between process needs. VSE NextGen could expand to encompass some of the grading needs, as the per shot format works exceptionally well for such a need, or interface with a custom nodal grading view takes onto the nodal view. In this way, the VSE would evolve from an isolated element and toward a “strip view” of a shot list.
 
 # How does committing to an offline system aid an artist?
 A gathering of tidbits that relate to some general rules of thumb in post production.
