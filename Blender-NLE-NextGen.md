@@ -59,8 +59,8 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 
 # What is the VSE?
 It would be a dire crime to force an application to be something that it is not. So what is the VSE in relationship to the projects it contributed to?
-* Big Buck Bunny and Sintel are examples of a traditional 3D animation package.
-* Tears of Steel is an example of a motion picture visual effects project.
+* Big Buck Bunny and Sintel are examples of a traditional 3D animation project, complete with labyrinthine complexity of effects and post work.
+* Tears of Steel is an example of a motion picture visual effects project. Also complete with labyrinthine complexity per shot.
 There are common needs within these scenarios.
 * Per shot grading at finishing phase.
 * High quality image manipulations.
