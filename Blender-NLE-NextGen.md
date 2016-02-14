@@ -32,8 +32,8 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 
 ## Offline or Online?
 * Suffering from an identity crisis. Is it an online editor? Is it an offline editor?
- * Have there been any successful online editors? Avid and Final Cut Pro only form a small portion of a larger ecosystem that is rounded out by software such as Nuke, Houdini, ProTools, etc.
- * Have there been any grass root success stories from less commercial companies that have succeeded?
+ * Have there been any successful online editors? Avid and Final Cut Pro only form a small portion of a larger ecosystem that is rounded out by software such as Nuke, Houdini, ProTools, etc. in a disproportionate majority of efforts that deal with the types of projects listed as examples above, nothing more than text files are utilized from the NLEs above.
+ * Have there been any grass root success stories from less commercial companies, with less numbers dedicated to development that have succeeded?
  * Is the inherent strength of an online system, the ability to edit swiftly and make creative decisions based on timing, dissolved when such a tool attempts to reach for larger influence? Have-cake-and-eat-it-too naivety.
  * The idea of an always-online NLE is rooted in the misguided assumption that computing power will eventually catch up. However, [Blinn's Law holds fast](https://nevalalee.wordpress.com/2011/08/09/blinns-law-and-the-paradox-of-efficiency/).
 
