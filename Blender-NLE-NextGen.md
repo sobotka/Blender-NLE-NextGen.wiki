@@ -95,9 +95,9 @@ By defining the role clearly, certain design decisions become answered without a
 * Limit the scope of the VSE input codecs issues. Insist on an internal and stable codec for ingestion. Community could extend the input path via simple scripts harnessing FFMPEG, LibAV, or customized needs.
 * Limits the scope of VSE output codec issues. Insist on a few clearly defined and historically accepted formats. Where DPX is likely, the ability to output to standard historical codecs can focus limited developer resources to further flesh out these formats with solid granularity. Targets might include DNxHD and ProRes.
 * Focus on key needs with regards to interchanges such as timecode and basic format support such as CMX3600 for input and output.
-* Dismiss flame wars of energy.
+* Clear design goals dismiss flame wars that tap energy.
 * Speed up artist workflow in clearly outlining the role of the VSE in a larger pipeline view.
-* Clearly divide between process needs. VSE NextGen could expand to encompass some of the grading needs, as the per shot format works exceptionally well for such a need, or interface with a custom grading view.
+* Clearly divide between process needs. VSE NextGen could expand to encompass some of the grading needs, as the per shot format works exceptionally well for such a need, or interface with a custom nodal grading view takes onto the nodal view.
 
 # How does committing to an offline system aid an artist?
 A gathering of tidbits that relate to some general rules of thumb in post production.
