@@ -1,4 +1,21 @@
+# What is This Document? #
 This document is a distillation of having participated in motion picture imaging for an extended period as well as having watched countless Libre / Open Source editors attempt the massive task. It is with this unique vantage that the following design tenets are proposed as guidelines for design of Blender's VSE redesign.
+
+# What Might a Pipeline Look Like Using this Outline? #
+
+ 1. **Animatic / Previsualization**
+  - The reimagined strip view would fulfill the same role as the VSE here, syncing up various thumbnailed sketches or proxied slugs for assembling a completed pre-production vision.
+ 1. **Editorial**
+  - Assuming footage has been rendered or shot, editorial takes the work up to final cut / picture lock.
+  - All archival footage assets are substituted for offline quality versions.
+  - Offline colour adjustments / blending should match relatively closely to the final online renderings, but still reduced quality for realtime playback, yet useful in terms of numerical values for interchanging into other contexts or applications.
+ 1. **Assembling of Complex Shots**
+  - Where shots require several elements to complete, the strip view would help assemble them in a *conforming* fashion, ready for commencement of final work in the compositor or another tool.
+ 1. **Grading**
+  - Per-shot complex grades are accomplished in conjunction with the strip view, where an additional per-shot nodal grading chain could be constructed based on the shot metadata such as frames etc.
+  - Virtually identical to the existing pattern of materials in the nodal compositor for use with Cycles; one material per node view, one shot per node view.
+ 1. **Conforming**
+  - The act of bundling up all finished frames into a final work, including pixel perfect, highest possible quality blending, dissolving, and such between shots.
 
 # Whos (The Guiding Light) #
 Target audience remains the core audience at the tip of the spear regarding Blender development. Small studios and intermediate to expert imagers focused on moving images.
