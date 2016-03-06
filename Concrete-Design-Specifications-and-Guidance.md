@@ -4,7 +4,7 @@ This document is a distillation of having participated in motion picture imaging
 Target audience remains the core audience at the tip of the spear regarding Blender development. Small studios and intermediate to expert imagers focused on moving images.
 
 # Whats (The Commandments) #
- 1. **Offline / Always a Proxy, but Close** Thou shalt be an offline editor in all ways, not worrying about final production online quality.
+ 1. **Offline / Always a Proxy, but Close** Thou shalt be an offline editor in all ways, not obsessing or dragging thee design in incorrect ways.
  1. **Plays Well With Others / Don't Attempt Nor Worry About Doing Everything** Thou shalt support an interchange / interoperability with thy neighbor. Thou shalt not misconstrue this rule to mean that all neighbors are equal, but rather consider industrial imaging neighbors only, such as Resolve, Nuke, Baselight, Lustre, Hiero, and such.
  1. **Blender Design Patterns / Not Reinventing the Wheel** Thou shalt leverage existing Blender workflow principles and design patterns.
  1. **Realtime Performance / Many Shots, No Waiting** Thou shalt move swiftly and implement design patterns that support said realtime in spite of Blinn's Law.
