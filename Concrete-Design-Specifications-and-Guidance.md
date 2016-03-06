@@ -10,7 +10,7 @@ Target audience remains the core audience at the tip of the spear regarding Blen
  1. **Realtime Performance / Many Shots, No Waiting** Thou shalt move swiftly and implement design patterns that support said realtime in spite of Blinn's Law.
  1. **Precision Accuracy of Frames and Audio / A Slipped Frame is a Failed Project** Thou shalt never slip a frame or slide an audio track.
  1. **BINAC** **B**lender **I**s **N**ot **A**n **E**ncoder. Thou shall not worry about Quake 2 codecs, Second Life video formats, despite the Linden Dollars offered. Thou shall remember **Commandment Two**. Thous shalt treat still images as thy would treat thyself.
- 1. **Blocking and Beats / Good Enough is Good Enough** Thou shalt focus on beats and blocking with **Commandment Five**. Thou shalt not lay nor mingle with pixel intercourse.
+ 1. **Blocking and Beats / Close Enough to Online is Great** Thou shalt focus on beats and blocking with **Commandment Five**. Thou shalt not lay nor mingle with pixel intercourse.
  1. **Strips as View / Interact and Serve Other Views**. Thou shall not be firewalled and share metadata.
 
 # Hows #
