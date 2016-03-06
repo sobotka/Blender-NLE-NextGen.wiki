@@ -1,22 +1,47 @@
+This document is a distillation of having participated in motion picture imaging for an extended period as well as having watched countless Libre / Open Source editors attempt the massive task. It is with this unique vantage that the following design tenets are proposed as guidelines for design of Blender's VSE redesign.
+
 # Whos (The Guiding Light) #
-Target audience remains the core audience at the tip of the spear regarding Blender development. Small studios, independent artists, and intermediate to advanced imagers focused on moving images.
+Target audience remains the core audience at the tip of the spear regarding Blender development. Small studios and intermediate to expert imagers focused on moving images.
 
 # Whats (The Commandments) #
  1. **Offline / Always a Proxy, but Close** Thou shalt be an offline editor in all ways, not worrying about final production online quality.
  1. **Plays Well With Others / Don't Attempt Nor Worry About Doing Everything** Thou shalt support an interchange / interoperability with thy neighbor. Thou shalt not misconstrue this rule to mean that all neighbors are equal, but rather consider industrial imaging neighbors only, such as Resolve, Nuke, Baselight, Lustre, Hiero, and such.
  1. **Blender Design Patterns / Not Reinventing the Wheel** Thou shalt leverage existing Blender workflow principles and design patterns.
  1. **Realtime Performance / Many Shots, No Waiting** Thou shalt move swiftly and implement design patterns that support said realtime in spite of Blinn's Law.
- 1. **Precision Accuracy / A Slipped Frame is a Failed Project** Thou shalt never slip a frame or slide an audio track.
- 1. **BINAC** **B**lender **I**s **N**ot **A**n **E**ncoder. Thou shall not worry about Quake 2 codecs, Second Life video formats, despite the Linden Dollars offered. Thou shall remember **Commandment Two**.
+ 1. **Precision Accuracy of Frames and Audio / A Slipped Frame is a Failed Project** Thou shalt never slip a frame or slide an audio track.
+ 1. **BINAC** **B**lender **I**s **N**ot **A**n **E**ncoder. Thou shall not worry about Quake 2 codecs, Second Life video formats, despite the Linden Dollars offered. Thou shall remember **Commandment Two**. Thous shalt treat still images as thy would treat thyself.
  1. **Blocking and Beats / Good Enough is Good Enough** Thou shalt focus on beats and blocking with **Commandment Five**. Thou shalt not lay nor mingle with pixel intercourse.
  1. **Strips as View / Interact and Serve Other Views**. Thou shall not be firewalled and share metadata.
- 1. **Still Image Formats / The Still Image is a First Class Citizen** Thou shall not frown upon the single archival frame.
 
 # Hows #
 
  1. **Offline / Always a Proxy, but Close**
   1. Half float. In order to support as-close-as-possible to online results, half float is required for proper linearization and offline manipulations.
-  1. Variables, curves, and numerical values should strive to be 1:1 with their online counterparts, such as those values found in the compositor, or ASC CDL values.
+  1. Variables, curves, and numerical values should strive to be 1:1 with their online counterparts, such as those values found in the compositor.
+  1. Looks / LUTs / ASC CDL values should be close, quantization notwithstanding, to full offline quality.
  1. **Plays Well With Others / Don't Attempt Nor Worry About Doing Everything**
   1. Support some forms of existing EDLs for interchange. Baseline reference for interchange support should be interactions with Hiero and Resolve.
   1. Support / Carve out a Libre / Open Source variant of an EDL format. In the case of a focused Blender variant, aspire to keep it well documented for other projects to uptake.
+ 1. **Blender Design Patterns / Not Reinventing the Wheel**
+  1. Do not upend existing Blender design patterns, and instead reuse concepts for the imagers' mental models. Example might be per shot nodal grading view as with Cycles nodal materials; one node view per shot.
+ 1. **Realtime Performance / Many Shots, No Waiting**
+  1. Any design facet that challenges performance should cede to performance. Remember, the vision is to be a strictly offline editor, meaning quality issues never end up in the final frame.
+  1. Not laden the design with GPU troublesome worries. While a great vision, compositor redesign failed miserably on this front. Editing should provide a scalable path for even lower specification machines as again, the vision is strictly offline.
+ 1. **Precision Accuracy / A Slipped Frame is a Failed Project**
+  1. Frame accuracy is a key tenet and should be a design focus for all things. 
+  1. Consider LibLTC for audio time code.
+  1. Codec considerations must consider this design tenet. Problematic codecs with long GoPs should simply be out of scope.
+ 1. **BINAC** **B**lender **I**s **N**ot **A**n **E**ncoder
+  1. Still image formats are the preferred format, and first class citizens for ingestion.
+  1. Ingestion codecs should be limited to an extremely thin selection.
+  1. Alleviate developer strain due to codec woes; the exit point of the strip view is always an interchange format first, with an extremely thin selection of codecs for realtime playback / dailies. Candidates on the export codec front might include H264, ProRes, DNxHD, with FFv1 as the viable Libre variant.
+  1. All formats, as per **Commandment One**, be rendered to a half float, always-in-linearized-reference space format in consideration of **Commandment Four**.
+ 1. **Blocking and Beats / Good Enough is Good Enough**
+  1. The role of an offline NLE is to support swift creative choices regarding beats, blocking, and other such timing. As such, provided tools and import / export needs should focus on this facet.
+  1. Import / export of above traits should be in accordance with **Commandment Two**. Markers, spline curves, adjustment sets, etc. should all be considered valuable assets subject to interchange.
+ 1. **Strips as View / Interact and Serve Other Views**
+  1. Any redesign of the VSE should consider itself more akin to a view in the same way that the compositor, 3D view, UV / Image Editor, etc. extend and communicate internal data in different ways.
+  1. The redesign is an invaluable resource in:
+   1. NLE. Editing, blocking, timing, one-light grading, syncing, etc.
+   1. Grading. Last phase of a traditional production cycle. One grade per shot would allow the strip view to work in conjunction with a new compositor view akin to the Cycles texture stack.
+   1. Conforming / Finishing. The process of assembling all final, archival frames into a single frame stack for pixel perfect 32 bit float blending, dissolving, cutting, etc.
