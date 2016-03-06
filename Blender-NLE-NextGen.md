@@ -1,4 +1,4 @@
-A collection of thoughts regarding the current state of the VSE and musings regarding potential directions for the future.
+A collection of thoughts regarding the current state of the VSE and musings regarding potential directions for the future. Concrete design direction thoughts and justifications located here.
 
 # Pros of Current VSE Implementation
 
