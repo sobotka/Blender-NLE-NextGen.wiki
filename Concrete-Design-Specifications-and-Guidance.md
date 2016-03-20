@@ -59,6 +59,6 @@ Target audience remains the core audience at the tip of the spear regarding Blen
  1. **Strips as View / Interact and Serve Other Views**
   1. Any redesign of the VSE should consider itself more akin to a view in the same way that the compositor, 3D view, UV / Image Editor, etc. extend and communicate internal data in different ways.
   1. The redesign is an invaluable resource in:
-   1. NLE. Editing, blocking, timing, one-light grading, syncing, etc.
-   1. Grading. Last phase of a traditional production cycle. One grade per shot would allow the strip view to work in conjunction with a new compositor view akin to the Cycles texture stack.
-   1. Conforming / Finishing. The process of assembling all final, archival frames into a single frame stack for pixel perfect 32 bit float blending, dissolving, cutting, etc.
+    1. NLE. Editing, blocking, timing, one-light grading, syncing, etc.
+    1. Grading. Last phase of a traditional production cycle. One grade per shot would allow the strip view to work in conjunction with a new compositor view akin to the Cycles texture stack.
+    1. Conforming / Finishing. The process of assembling all final, archival frames into a single frame stack for pixel perfect 32 bit float blending, dissolving, cutting, etc.
