@@ -37,7 +37,7 @@ Target audience remains the core audience at the tip of the spear regarding Blen
   1. Variables, curves, and numerical values should strive to be 1:1 with their online counterparts, such as those values found in the compositor.
   1. Looks / LUTs / ASC CDL values should be close, quantization notwithstanding, to full offline quality.
  1. **Plays Well With Others / Don't Attempt Nor Worry About Doing Everything**
-  1. Support some forms of existing EDLs for interchange. Baseline reference for interchange support should be interactions with Hiero and Resolve.
+  1. Interchange first and always. Support some forms of existing EDLs for interchange. Baseline reference for interchange support should be interactions with Hiero and Resolve.
   1. Support / Carve out a Libre / Open Source variant of an EDL format. In the case of a focused Blender variant, aspire to keep it well documented for other projects to uptake.
  1. **Blender Design Patterns / Not Reinventing the Wheel**
   1. Do not upend existing Blender design patterns, and instead reuse concepts for the imagers' mental models. Example might be per shot nodal grading view as with Cycles nodal materials; one node view per shot.
