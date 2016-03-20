@@ -46,7 +46,7 @@ Target audience remains the core audience at the tip of the spear regarding Blen
   1. Not laden the design with GPU troublesome worries. While a great vision, compositor redesign failed miserably on this front. Editing should provide a scalable path for even lower specification machines as again, the vision is strictly offline.
  1. **Precision Accuracy / A Slipped Frame is a Failed Project**
   1. Frame accuracy is a key tenet and should be a design focus for all things. 
-  1. Consider LibLTC for audio time code.
+  1. Consider [LibLTC](https://github.com/x42/libltc) for audio time code.
   1. Codec considerations must consider this design tenet. Problematic codecs with long GoPs should simply be out of scope.
  1. **BINAC** **B**lender **I**s **N**ot **A**n **E**ncoder
   1. Still image formats are the preferred format, and first class citizens for ingestion.
