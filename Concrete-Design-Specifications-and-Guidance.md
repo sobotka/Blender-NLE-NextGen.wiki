@@ -18,7 +18,7 @@ This document is a distillation of having participated in motion picture imaging
   - The act of bundling up all finished frames into a final work, including pixel perfect, highest possible quality blending, dissolving, and such between shots.
 
 # Whos (The Guiding Light) #
-Target audience remains the core audience at the tip of the spear regarding Blender development. Small studios and intermediate to expert imagers focused on moving images.
+Target audience remains the core audience at the tip of the spear regarding Blender development: Small studios and intermediate to advanced imagers focused on moving images.
 
 # Whats (The Commandments) #
  1. **Offline / Always a Proxy, but Close** Thou shalt be an offline editor in all ways, not obsessing or dragging thee design in incorrect ways.
