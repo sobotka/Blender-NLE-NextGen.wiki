@@ -35,7 +35,7 @@ Target audience remains the core audience at the tip of the spear regarding Blen
  1. **Offline / Always a Proxy, but Close**
   1. Half float. In order to support as-close-as-possible to online results, half float is required for proper linearization and offline manipulations.
   1. Variables, curves, and numerical values should strive to be 1:1 with their online counterparts, such as those values found in the compositor.
-  1. Looks / LUTs / ASC CDL values should be close, quantization notwithstanding, to full offline quality.
+  1. Looks / LUTs / ASC CDL values should be close, quantization notwithstanding, to full online quality.
  1. **Plays Well With Others / Don't Attempt Nor Worry About Doing Everything**
   1. Interchange first and always. Support some forms of existing EDLs for interchange. Baseline reference for interchange support should be interactions with Hiero and Resolve.
   1. Support / Carve out a Libre / Open Source variant of an EDL format. In the case of a focused Blender variant, aspire to keep it well documented for other projects to uptake.
