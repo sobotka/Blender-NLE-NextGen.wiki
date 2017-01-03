@@ -48,8 +48,8 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 
 ## Lack of SMPTE Timecode
 * The ability to sync off camera audio for cutting is made more cumbersome without timecode, even as a stand alone editor.
- * Huge need for timecode if interchange is considered.
- * Timecode is ''not'' complex, but merely a minor bump of effort in the greater picture.
+ * Huge need for timecode if interchange is considered. Not to be confused with timestamps related to codec decoding / encoding.
+ * Timecode is not complex, but merely a minor bump of effort in the greater picture.
  * [LibTLC appears to be robust enough to handle this](https://github.com/x42/libltc).
 
 ## Mixed Bag of Codec Issues (FFMPEG)
