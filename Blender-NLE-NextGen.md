@@ -9,7 +9,7 @@ A collection of thoughts regarding the current state of the VSE and musings rega
  * Decent stability assuming codec woes are avoided.
 
 ## Industrial File Format Support
-* Has a solid 75% support of EXR. 60% DPX. Minor missing details include metadata support and like minors. DPX could use customization of transfer curve variables etc.
+* Has a solid 75% support of EXR. 40% DPX, mostly broken. Minor missing details include metadata support and like minors. DPX is hard coded and requires a fully OCIO enabled loading.
 
 ## Treats Frames as First Class Citizens
 * Series of still frames are treated as first class citizens, allowing for scrubbing of various still image formats.
