@@ -36,7 +36,7 @@ A collection of thoughts regarding the current state of the VSE and musings rega
  * Have there been any grass root success stories from less commercial companies, with less numbers dedicated to development that have succeeded?
  * Is the inherent strength of an online system, the ability to edit swiftly and make creative decisions based on timing, dissolved when such a tool attempts to reach for larger influence? Have-cake-and-eat-it-too naivety.
  * The idea of an always-online NLE is rooted in the misguided assumption that computing power will eventually catch up. However, [Blinn's Law holds fast](https://nevalalee.wordpress.com/2011/08/09/blinns-law-and-the-paradox-of-efficiency/). Frequently, always-online NLEs exist as entry points for other ecosystem components for the companies that offer them, as opposed to precise tools for existing within a larger environment.
-
+ * > But these feature films, even the low budget ones, all used a traditional offline workflow that involved a handoff from the editors to a separate finishing team at another facility. https://blog.frame.io/2018/03/05/oscar-2018-workflows/
 ## Forked Code Paths
 * Lack of reuse of quality imaging components that are largely found within the compositor. The division between the need for performance for real-time preview using unsigned bytes versus the need for quality via thirty two bit float is a deep divide.
  * Code for the VSE needs to be custom coded for the lesser quality unsigned char representation in many cases. Stems from identity crisis above.
