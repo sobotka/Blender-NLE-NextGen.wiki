@@ -1,6 +1,8 @@
 # What is This Document? #
 This document is a distillation of having participated in motion picture imaging for an extended period as well as having watched countless Libre / Open Source editors attempt the massive task. It is with this unique vantage that the following design tenets are proposed as guidelines for design of Blender's VSE redesign.
 
+To avoid confusion in terminology, this document uses the terms **offline** and **online**. They are used in the historical context of editorial, where **offline* represents a reduced quality version and **online** represents the highest possible quality. This is somewhat an inversion of *rendering* terms, where online rendering represents the real time version, and offline the non-real time.
+
 # What Might a Pipeline Look Like Using this Outline? #
 
  1. **Animatic / Previsualization**
