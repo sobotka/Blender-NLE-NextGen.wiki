@@ -5,8 +5,8 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 ## It Works
 
 * Actually works in a small production environment. About best in breed of open source editing options. By "works":
- * One can perform an assembly, rough cut, and work to a final cut all on proxies. With a flip, masters can be generated in applicable formats such as 32 bit EXRs and post production work can commence.
- * Decent stability assuming codec woes are avoided.
+   * One can perform an assembly, rough cut, and work to a final cut all on proxies. With a flip, masters can be generated in applicable formats such as 32 bit EXRs and post production work can commence.
+   * Decent stability assuming codec woes are avoided.
 
 ## Industrial File Format Support
 * Has a solid 75% support of EXR. 40% DPX, mostly broken. Minor missing details include metadata support and like minors. DPX is hard coded and requires a fully OCIO enabled loading.
