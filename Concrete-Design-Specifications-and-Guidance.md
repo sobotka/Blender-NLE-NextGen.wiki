@@ -59,7 +59,7 @@ Target audience remains the core audience at the tip of the spear regarding Blen
 ## Blocking and Beats / Good Enough is Good Enough ##
   - The role of an offline NLE is to support swift creative choices regarding beats, blocking, and other such timing. As such, provided tools and import / export needs should focus on this facet. ** A Shot View is simply a time based view of the data **.
   - Import / export of above traits should be in accordance with **Commandment Two**. Markers, spline curves, adjustment sets, etc. should all be considered valuable assets subject to interchange.
- 1. **Strips as View / Interact and Serve Other Views**
+## Strips View / Interact and Serve Other Views; Reborn as Shot View ##
   - Any redesign of the VSE should consider itself more akin to a view in the same way that the compositor, 3D view, UV / Image Editor, etc. extend and communicate internal data in different ways.
   - The redesign is an invaluable resource in:
     - NLE. Logging, editing, blocking, timing, one-light grading, syncing, etc.
