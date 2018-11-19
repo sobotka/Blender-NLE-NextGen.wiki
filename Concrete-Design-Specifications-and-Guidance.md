@@ -35,32 +35,33 @@ Target audience remains the core audience at the tip of the spear regarding Blen
 # Hows #
 
  1. **Offline / Always a Proxy, but Close**
-  1. Half float. In order to support as-close-as-possible to online results, half float is required for proper linearization and offline manipulations.
-  1. Variables, curves, and numerical values should strive to be 1:1 with their online counterparts, such as those values found in the compositor.
-  1. Looks / LUTs / ASC CDL values should be close, quantization notwithstanding, to full online quality.
+  - Half float. In order to support as-close-as-possible to online results, half float is required for proper linearization and offline manipulations.
+  - Variables, curves, and numerical values should strive to be 1:1 with their online counterparts, such as those values found in the compositor.
+  - Looks / LUTs / ASC CDL values should be close, quantization notwithstanding, to full online quality.
  1. **Plays Well With Others / Don't Attempt Nor Worry About Doing Everything**
-  1. Interchange first and always. Support some forms of existing EDLs for interchange. Baseline reference for interchange support should be interactions with Hiero and Resolve.
-  1. Support / Carve out a Libre / Open Source variant of an EDL format. In the case of a focused Blender variant, aspire to keep it well documented for other projects to uptake.
+  - Interchange first and always. Support some forms of existing EDLs for interchange. Baseline reference for interchange support should be interactions with Hiero and Resolve.
+  - Support / Carve out a Libre / Open Source variant of an EDL format. In the case of a focused Blender variant, aspire to keep it well documented for other projects to uptake. Update: OpenTimelineIO!
  1. **Blender Design Patterns / Not Reinventing the Wheel**
-  1. Do not upend existing Blender design patterns, and instead reuse concepts for the imagers' mental models. Example might be per shot nodal grading view as with Cycles nodal materials; one node view per shot.
+  - Do not upend existing Blender design patterns, and instead reuse concepts for the imagers' mental models. Example might be per shot nodal grading view as with Cycles nodal materials; one node view per shot.
  1. **Realtime Performance / Many Shots, No Waiting**
-  1. Any design facet that challenges performance should cede to performance. Remember, the vision is to be a strictly offline editor, meaning quality issues never end up in the final frame.
-  1. Not laden the design with GPU troublesome worries. While a great vision, compositor redesign failed miserably on this front. Editing should provide a scalable path for even lower specification machines as again, the vision is strictly offline.
+  - Any design facet that challenges performance should cede to performance. Remember, the vision is to be a strictly offline editor, meaning quality issues never end up in the final frame.
+  - Not laden the design with GPU troublesome worries. While a great vision, compositor redesign failed miserably on this front. Editing should provide a scalable path for even lower specification machines as again, the vision is strictly offline. Aka “Make it work with the CPU and everything else is bonus.”
  1. **Precision Accuracy / A Slipped Frame is a Failed Project**
-  1. Frame accuracy is a key tenet and should be a design focus for all things. 
-  1. Consider [LibLTC](https://github.com/x42/libltc) for audio time code.
-  1. Codec considerations must consider this design tenet. Problematic codecs with long GoPs should simply be out of scope.
+  - Frame accuracy is a key tenet and should be a design focus for all things. 
+  - Consider [LibLTC](https://github.com/x42/libltc) for audio time code.
+  - Codec considerations must consider this design tenet. Problematic codecs with long GoPs should simply be out of scope.
  1. **BINAC** **B**lender **I**s **N**ot **A**n **E**ncoder
-  1. Still image formats are the preferred format, and first class citizens for ingestion.
-  1. Ingestion codecs should be limited to an extremely thin selection.
-  1. Alleviate developer strain due to codec woes; the exit point of the strip view is always an interchange format first, with an extremely thin selection of codecs for realtime playback / dailies. Candidates on the export codec front might include H264, ProRes, DNxHD, with FFv1 as the viable Libre variant.
-  1. All formats, as per **Commandment One**, be rendered to a half float, always-in-linearized-reference space format in consideration of **Commandment Four**.
+  - Still image formats are the preferred format, and first class citizens for ingestion.
+  - Ingestion codecs should be limited to an extremely thin selection.
+  - Alleviate developer strain due to codec woes; the exit point of the strip view is always an interchange format first, with an extremely thin selection of codecs for realtime playback / dailies. Candidates on the export codec front might include H264, ProRes, DNxHD, with FFv1 as the viable Libre variant.
+  - All formats, as per **Commandment One**, be rendered to a half float, always-in-linearized-reference space format in consideration of **Commandment Four**.
  1. **Blocking and Beats / Good Enough is Good Enough**
-  1. The role of an offline NLE is to support swift creative choices regarding beats, blocking, and other such timing. As such, provided tools and import / export needs should focus on this facet.
-  1. Import / export of above traits should be in accordance with **Commandment Two**. Markers, spline curves, adjustment sets, etc. should all be considered valuable assets subject to interchange.
+  - The role of an offline NLE is to support swift creative choices regarding beats, blocking, and other such timing. As such, provided tools and import / export needs should focus on this facet. ** A Shot View is simply a time based view of the data **.
+  - Import / export of above traits should be in accordance with **Commandment Two**. Markers, spline curves, adjustment sets, etc. should all be considered valuable assets subject to interchange.
  1. **Strips as View / Interact and Serve Other Views**
-  1. Any redesign of the VSE should consider itself more akin to a view in the same way that the compositor, 3D view, UV / Image Editor, etc. extend and communicate internal data in different ways.
-  1. The redesign is an invaluable resource in:
-    1. NLE. Editing, blocking, timing, one-light grading, syncing, etc.
-    1. Grading. Last phase of a traditional production cycle. One grade per shot would allow the strip view to work in conjunction with a new compositor view akin to the Cycles texture stack.
-    1. Conforming / Finishing. The process of assembling all final, archival frames into a single frame stack for pixel perfect 32 bit float blending, dissolving, cutting, etc.
+  - Any redesign of the VSE should consider itself more akin to a view in the same way that the compositor, 3D view, UV / Image Editor, etc. extend and communicate internal data in different ways.
+  - The redesign is an invaluable resource in:
+    - NLE. Logging, editing, blocking, timing, one-light grading, syncing, etc.
+    - Grading. Last phase of a traditional production cycle. One grade per shot would allow the strip view to work in conjunction with a new compositor view akin to the Cycles texture stack.
+    - Conforming / Finishing. The process of assembling all final, archival frames into a single frame stack for pixel perfect 32 bit float blending, dissolving, cutting, etc.
+    - Compositing. Useful for conforming as per above.
