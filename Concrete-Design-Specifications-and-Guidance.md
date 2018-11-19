@@ -34,28 +34,29 @@ Target audience remains the core audience at the tip of the spear regarding Blen
 
 # Hows #
 
- 1. **Offline / Always a Proxy, but Close**
+## Offline / Always a Proxy, but Damn Close ##
   - Half float. In order to support as-close-as-possible to online results, half float is required for proper linearization and offline manipulations.
   - Variables, curves, and numerical values should strive to be 1:1 with their online counterparts, such as those values found in the compositor.
   - Looks / LUTs / ASC CDL values should be close, quantization notwithstanding, to full online quality.
- 1. **Plays Well With Others / Don't Attempt Nor Worry About Doing Everything**
+## Plays Well With Others / Don't Attempt Nor Worry About Doing Everything ##
   - Interchange first and always. Support some forms of existing EDLs for interchange. Baseline reference for interchange support should be interactions with Hiero and Resolve.
   - Support / Carve out a Libre / Open Source variant of an EDL format. In the case of a focused Blender variant, aspire to keep it well documented for other projects to uptake. Update: OpenTimelineIO!
- 1. **Blender Design Patterns / Not Reinventing the Wheel**
+## Blender Design Patterns / Not Reinventing the Wheel ##
   - Do not upend existing Blender design patterns, and instead reuse concepts for the imagers' mental models. Example might be per shot nodal grading view as with Cycles nodal materials; one node view per shot.
- 1. **Realtime Performance / Many Shots, No Waiting**
+## Realtime Performance / Many Shots, No Waiting ##
   - Any design facet that challenges performance should cede to performance. Remember, the vision is to be a strictly offline editor, meaning quality issues never end up in the final frame.
   - Not laden the design with GPU troublesome worries. While a great vision, compositor redesign failed miserably on this front. Editing should provide a scalable path for even lower specification machines as again, the vision is strictly offline. Aka “Make it work with the CPU and everything else is bonus.”
- 1. **Precision Accuracy / A Slipped Frame is a Failed Project**
+  - No corner should be cut that mangles the interactions with the output. Nonlinear blending or ignoring colour transforms *is not an option*.
+## Precision Accuracy / A Slipped Frame is a Failed Project ##
   - Frame accuracy is a key tenet and should be a design focus for all things. 
   - Consider [LibLTC](https://github.com/x42/libltc) for audio time code.
   - Codec considerations must consider this design tenet. Problematic codecs with long GoPs should simply be out of scope.
- 1. **BINAC** **B**lender **I**s **N**ot **A**n **E**ncoder
+## BINAC **B**lender **I**s **N**ot **A**n **E**ncoder ##
   - Still image formats are the preferred format, and first class citizens for ingestion.
   - Ingestion codecs should be limited to an extremely thin selection.
   - Alleviate developer strain due to codec woes; the exit point of the strip view is always an interchange format first, with an extremely thin selection of codecs for realtime playback / dailies. Candidates on the export codec front might include H264, ProRes, DNxHD, with FFv1 as the viable Libre variant.
   - All formats, as per **Commandment One**, be rendered to a half float, always-in-linearized-reference space format in consideration of **Commandment Four**.
- 1. **Blocking and Beats / Good Enough is Good Enough**
+## Blocking and Beats / Good Enough is Good Enough ##
   - The role of an offline NLE is to support swift creative choices regarding beats, blocking, and other such timing. As such, provided tools and import / export needs should focus on this facet. ** A Shot View is simply a time based view of the data **.
   - Import / export of above traits should be in accordance with **Commandment Two**. Markers, spline curves, adjustment sets, etc. should all be considered valuable assets subject to interchange.
  1. **Strips as View / Interact and Serve Other Views**
