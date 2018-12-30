@@ -4,12 +4,12 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 
 ## It Works
 
-* Actually works in a small production environment. About best in breed of open source editing options. By "works":
+* Somewhat manageable limping along in a small production environment. About best in breed of open source editing options. By "works":
    * One can perform an assembly, rough cut, and work to a final cut all on proxies. With a flip, masters can be generated in applicable formats such as 32 bit EXRs and post production work can commence.
    * Decent stability assuming codec woes are avoided.
 
 ## Industrial File Format Support
-* Has a solid 75% support of EXR. 40% DPX, mostly broken. Minor missing details include metadata support and like minors. DPX is hard coded and requires a fully OCIO enabled loading.
+* Has a solid 75% support of EXR. 40% DPX, mostly broken. Minor missing details include metadata support and like minors. DPX is hard coded and requires a fully OCIO enabled loading. EXRs ignore fundamentally mandatory colour transforms, etc.
 
 ## Treats Frames as First Class Citizens
 * Series of still frames are treated as first class citizens, allowing for scrubbing of various still image formats.
@@ -20,11 +20,16 @@ A collection of thoughts regarding the current state of the VSE and musings rega
  * FCurves are copy / pasteable which helps for transferring a blocked in effect for reassembly.
 
 ## Creative Design
-* Decent drag and drop shuffling of strips with multi layer / channel support for creative manipulations.
+* Decent drag and drop shuffling of strips with multi layer / channel paradigm for creative manipulations.
  * Very creative for experimenting with edits.
  * Rapid table-top styled creativity for shuffling strips around and experimenting.
 
 # Cons of Current VSE Implementation
+## Broken Pixel Handling
+* Eight bit horrible code paths.
+* Broken nonlinear reference hack.
+* Disconnect between high quality “online” in compositor results versus lower quality “offline” results in VSE.
+
 ## Historical Conventions
 * Conventional editing paradigms missing such as in out point selection and ripple, roll, etc. edits. Tied deeply with the architecture of a singular play head.
  * May clash with above table-top style of design pattern. Research needed here.
