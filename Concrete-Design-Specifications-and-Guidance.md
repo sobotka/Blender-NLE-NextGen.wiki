@@ -45,6 +45,8 @@ There are several problems with the VSE _current_ design that aren't immediately
 
 # Hows #
 
+## Listen Up ##
+  - Integrate Longitudinal Time Code metadata and data where needed; audio has been incredibly important to the open movies, and work needs to be accomplished in other tools. This includes the aforementioned metadata and channels, but also accurate LTC burn in.
 ## Get In / Get Out / Get Around ##
   - Make interchange a priority to get into and out of Blender across all of the touch points. This helps to get edits to other tools such a Digital Audio Workstations and Digital Content Creation platforms, including external tools for colourist work etc.
   - Work toward an in-Blender interchange around the above. It should become trivial to use the data set in the shot composer in the compositor, share and cross interact with markers and beats, etc.
