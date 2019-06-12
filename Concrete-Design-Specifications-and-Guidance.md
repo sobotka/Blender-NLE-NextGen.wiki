@@ -7,16 +7,16 @@ To avoid confusion in terminology, this document uses the terms **offline** and 
 
  1. **Animatic / Previsualization**
   - The reimagined strip view would fulfill the same role as the VSE here, syncing up various thumbnailed sketches or proxied slugs for assembling a completed pre-production vision.
- 1. **Editorial**
+ 2. **Editorial**
   - Assuming footage has been rendered or shot, editorial takes the work up to final cut / picture lock.
   - All archival footage assets are substituted for offline quality versions.
   - Offline colour adjustments / blending should match relatively closely to the final online renderings, but still reduced quality for realtime playback, yet useful in terms of numerical values for interchanging into other contexts or applications.
- 1. **Assembling of Complex Shots**
+ 3. **Assembling of Complex Shots**
   - Where shots require several elements to complete, the strip view would help assemble them in a *conforming* fashion, ready for commencement of final work in the compositor or another tool.
- 1. **Grading**
+ 4. **Grading**
   - Per-shot complex grades are accomplished in conjunction with the strip view, where an additional per-shot nodal grading chain could be constructed based on the shot metadata such as frames etc.
   - Virtually identical to the existing pattern of materials in the nodal compositor for use with Cycles; one material per node view, one shot per node view.
- 1. **Conforming**
+ 5. **Conforming**
   - The act of bundling up all finished frames into a final work, including pixel perfect, highest possible quality blending, dissolving, and such between shots.
 
 # Whos (The Guiding Light) #
@@ -29,7 +29,9 @@ This audience extends, obviously, more greatly to small studios and intermediate
 
 # Problems
 There are several problems with the VSE _current_ design that aren't immediately clear to people without some understanding of the nature of the Blender code paths. These include, but aren't limited to:
- 1. Interchange. Several of the open movies have required interchange with other pieces of software. This is fundamentally challenging both in the encoding but also in structure. Having files and media is one aspect that is challenging unto itself, but it is compounded by the need to itemize and communicate blueprints via Edit Decision List formats.
+ 1. **Interchange** Several of the open movies have required interchange with other pieces of software. This is fundamentally challenging both in the encoding but also in structure. Having files and media is one aspect that is challenging unto itself, but it is compounded by the need to itemize and communicate blueprints via Edit Decision List formats.
+ 1. **Redoing / Repeating work** Given that the code paths in the VSE differ based on bit depth, and the bit depth is insufficient for proper pixel manipulations to match the compositor, and the fact that the VSE is essentially firewalled from the rest of Blender, it is very challenging to get the highest quality out of it. That is, to do the work at the highest quality, the work would need to be conformed in the compositor with the full 32 bit float paths. Sadly, even beyond getting the work into the compositor, any settings or numerical values won't match the output between the two. Finally, even if they did match, the pixel manipulations happening in the VSE are fundamentally broken, meaning blurs, dissolves, overs, _do not work properly_.
+ 1. **Performance** Even for limited efforts, the results were suffering from extremely poor performance. While Richard A has contributed invaluable work on the caching, which wasn't present prior, this needs to be extended further with background rendering.
 
 # Whats (The Commandments) #
  1. **Offline / Always a Proxy, but Close** Thou shalt be an offline editor in all ways, not obsessing or dragging thee design in incorrect ways.
