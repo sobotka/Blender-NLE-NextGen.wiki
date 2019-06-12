@@ -67,9 +67,11 @@ There are several problems with the VSE _current_ design that aren't immediately
 ## Blender Design Patterns / Not Reinventing the Wheel ##
   - Do not upend existing Blender design patterns, and instead reuse concepts for the imagers' mental models. Example might be per shot nodal grading view as with Cycles nodal materials; one node view per shot.
 ## Realtime Performance / Many Shots, No Waiting ##
+  - Make caching on by default, and cache at half float with proper pixel pipeline in place.
+  - Extend cache with background threaded / GPU augmented rendering for the offline.
   - Any design facet that challenges performance should cede to performance. Remember, the vision is to be a strictly offline editor, meaning quality issues never end up in the final frame.
   - Not laden the design with GPU troublesome worries. While a great vision, compositor redesign failed miserably on this front. Editing should provide a scalable path for even lower specification machines as again, the vision is strictly offline. Aka “Make it work with the CPU and everything else is bonus.”
-  - No corner should be cut that mangles the interactions with the output. Nonlinear blending or ignoring colour transforms *is not an option*.
+  - No corner should be cut that mangles the interactions with the output. Nonlinear blending or ignoring colour transforms *is not an option*. Focus on keeping the work to be done once by making the offline preview as close as possible to the online, and in even some cases, good enough to render out and use as the final product for some projects.
 ## Precision Accuracy / A Slipped Frame is a Failed Project ##
   - Frame accuracy is a key tenet and should be a design focus for all things. 
   - Consider [LibLTC](https://github.com/x42/libltc) for audio time code.
