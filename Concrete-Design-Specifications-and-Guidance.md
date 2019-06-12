@@ -20,7 +20,16 @@ To avoid confusion in terminology, this document uses the terms **offline** and 
   - The act of bundling up all finished frames into a final work, including pixel perfect, highest possible quality blending, dissolving, and such between shots.
 
 # Whos (The Guiding Light) #
-Target audience remains the core audience at the tip of the spear regarding Blender development: Small studios and intermediate to advanced imagers focused on moving images.
+Part of the issue previously plaguing the VSE is a diversity of audiences pulling in a million diverse contexts. The designed audience is assumed to be the Blender Studio with respect to the open movies. The benefits of choosing such an audience is:
+1. Clear examples production problems that occurred historically, along with the solutions.
+2. First hand knowledge and experience that eclipses many entry level hobby demands.
+3. A specific design paradigm in that the work must fit within the contexts of the type of content Blender was designed to generate.
+
+This audience extends, obviously, more greatly to small studios and intermediate to advanced motion picture creators of course. Some audience members that may exist outside of this design scope include news needs, YouTube video blogger content, etc.
+
+# Problems
+There are several problems with the VSE _current_ design that aren't immediately clear to people without some understanding of the nature of the Blender code paths. These include, but aren't limited to:
+ 1. Interchange. Several of the open movies have required interchange with other pieces of software. This is fundamentally challenging both in the encoding but also in structure. Having files and media is one aspect that is challenging unto itself, but it is compounded by the need to itemize and communicate blueprints via Edit Decision List formats.
 
 # Whats (The Commandments) #
  1. **Offline / Always a Proxy, but Close** Thou shalt be an offline editor in all ways, not obsessing or dragging thee design in incorrect ways.
