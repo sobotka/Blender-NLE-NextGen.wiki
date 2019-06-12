@@ -25,7 +25,7 @@ Part of the issue previously plaguing the VSE is a diversity of audiences pullin
 2. First hand knowledge and experience that eclipses many entry level hobby demands.
 3. A specific design paradigm in that the work must fit within the contexts of the type of content Blender was designed to generate.
 
-This audience extends, obviously, more greatly to small studios and intermediate to advanced motion picture creators of course. Some audience members that may exist outside of this design scope include news needs, YouTube video blogger content, etc.
+The benefits of focusing on the above audience extends to small studios and intermediate to advanced motion picture creators, of course. Some audience members that may exist outside of this design scope include news needs, YouTube video blogger content, etc.
 
 # Problems
 There are several problems with the VSE _current_ design that aren't immediately clear to people without some understanding of the nature of the Blender code paths. These include, but aren't limited to:
