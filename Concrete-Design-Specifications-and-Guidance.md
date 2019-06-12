@@ -46,8 +46,8 @@ There are several problems with the VSE _current_ design that aren't immediately
 # Hows #
 
 ## Offline / Always a Proxy, but Damn Close ##
-  - Establish a clear and well defined dual code path; one for *offline*, and the other for *online*, such that trade offs can be made under a clear design context.
-  - Half float. In order to support as-close-as-possible to online results, half float is required for proper linearization and offline manipulations.
+  - Establish a clear and well defined dual code path; one for *offline*, and the other for *online*, such that trade offs can be made under a clear design context. For the online code path, reuse and polish the highest quality code paths in the compositor. For the offline, establish clear code paths with performance as the top priority, and matching offline as closely as possible.
+  - Half float. In order to support as-close-as-possible to online results, half float is required for proper linearization and offline manipulations. A custom log encoding flip flop could be used here to preserve bandwidth, at the cost of realtime flip flopping to and from scene referred linear. Likely sub-optimal in the latter case.
   - Variables, curves, and numerical values should strive to be 1:1 with their online counterparts, such as those values found in the compositor.
   - Looks / LUTs / ASC CDL values should be close, quantization notwithstanding, to full online quality.
 ## Plays Well With Others / Don't Attempt Nor Worry About Doing Everything ##
