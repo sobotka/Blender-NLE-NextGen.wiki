@@ -45,6 +45,10 @@ There are several problems with the VSE _current_ design that aren't immediately
 
 # Hows #
 
+## Get In / Get Out / Get Around ##
+  - Make interchange a priority to get into and out of Blender across all of the touch points. This helps to get edits to other tools such a Digital Audio Workstations and Digital Content Creation platforms, including external tools for colourist work etc.
+  - Work toward an in-Blender interchange around the above. It should become trivial to use the data set in the shot composer in the compositor, share and cross interact with markers and beats, etc.
+  - Transition components from the firewalled VSE for use in other areas. For example, migrate the strip UI to a strip viewer to aid in nodal compositing or grading workflows, or updating an interactive viewer for UI interactions with variables such as moving things around visually in the viewer.
 ## Offline / Always a Proxy, but Damn Close ##
   - Establish a clear and well defined dual code path; one for *offline*, and the other for *online*, such that trade offs can be made under a clear design context. For the online code path, reuse and polish the highest quality code paths in the compositor. For the offline, establish clear code paths with performance as the top priority, and matching offline as closely as possible.
   - Half float. In order to support as-close-as-possible to online results, half float is required for proper linearization and offline manipulations. A custom log encoding flip flop could be used here to preserve bandwidth, at the cost of realtime flip flopping to and from scene referred linear. Likely sub-optimal in the latter case.
