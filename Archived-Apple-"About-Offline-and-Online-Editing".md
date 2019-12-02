@@ -25,11 +25,10 @@ The audio mixing phase is analogous to the video online edit session: the goal i
 
 To transfer your sequence audio to an audio post-production application, you need to export two things.
 
-Audio clip information: In and Out points, location in sequence, and audio levels. Some people may simply call this an audio Edit Decision List. The audio media itself is not included.
+* Audio clip information: In and Out points, location in sequence, and audio levels. Some people may simply call this an audio Edit Decision List. The audio media itself is not included.
 Audio media files: These are the actual media files referred to by clips in your sequence.
 You can export your audio edit decisions to project interchange formats such as OMF, AAF, or the Final Cut Pro XML Interchange Format. Some audio applications can also recognize EDLs.
-
-Audio media files can be exported as AIFF, WAVE, Sound Designer II (SD2), or any other QuickTime-supported audio file format.
+* Audio media files can be exported as AIFF, WAVE, Sound Designer II (SD2), or any other QuickTime-supported audio file format.
 
 Important: Using the OMF and AAF formats, you can export both sequence information and media files in a single file. Although this file can be quite large, it can be convenient to have all the audio data you need in one self-contained file. Both an EDL and a file in Final Cut Pro XML Interchange Format contain only sequence information, not audio media. This means that in addition to the project interchange file, you need to transfer your audio media to the facility doing your mix.
 
