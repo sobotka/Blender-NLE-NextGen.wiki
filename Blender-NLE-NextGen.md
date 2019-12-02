@@ -75,7 +75,7 @@ There are common needs within these scenarios.
 # The Great Debate: Offline versus Online
 It is the firmest belief that Blender's current design scope is targeting sophisticated animation, motion, and graphics work. Where extended effort and quality are desired, offline systems provide the greatest fluidity level for interactions. Edit on work prints, and perform the heavy lifting on pristine archive deep bit depth frames.
 
-An entirely online-system is also not without merits, but is likely beyond the design direction Blender is evolving in. Newsrooms and in-the-field news types might find an offline system cumbersome, where speed to output is a critical factor. Further, the needs of such creators are vastly more limited with regard to deep images and complex visual needs.
+An entirely online-system is also not without merits, but is likely beyond the design direction Blender is evolving in. Newsrooms, YouTube celebrity posts, in-the-field news types, and once a year LOLCat videographers might find an offline system cumbersome, where speed to output is a critical factor. Further, the needs of such creators are vastly more limited with regard to deep images and complex visual needs.
 
 * Hardware never catches up. Just when hardware becomes acceptable for GenerationA needs, GenerationB needs have evolved. A concrete example in visual effects might be deep compositing. Just as 32 bit float processing has become a solid reality, talks of deeper bit depths or additional channels have entered into view.
 * GPUs have improved significantly, and yet there has been zero uptake in many pipelines. Why?
