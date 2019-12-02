@@ -5,7 +5,7 @@ The post-production phase begins with the raw source footage and ends with a com
 
 Here is an overview of the basic Final Cut Pro post-production workflow. As you begin your project, remember that there are no hard and fast rules for editing. Different editors have different working styles and, given the same source material, no two editors will cut the same finished program. The workflow described here offers just one example of how you might approach a typical project.
 
-Diagram. Diagram showing the Final Cut Pro Post-Production workflow.
+![post-production-workflow](https://user-images.githubusercontent.com/59577/69990417-7b3a0180-14fa-11ea-9855-77a26b5d207b.png)
 
 ## Stage 1: Planning
 Planning is where you choose your basic workflow, such as offline and online editing (for projects with a lot of media) or editing the uncompressed footage (for shorter projects with quick turnaround times); choose input and output formats; and plan for equipment requirements (such as hard disk space), timecode and sync requirements, effects shots and color correction, audio mixing requirements, and so on.
