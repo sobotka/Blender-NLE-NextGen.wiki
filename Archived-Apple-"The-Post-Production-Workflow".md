@@ -1,3 +1,5 @@
+EDITORS NOTE: This is a Wayback Machine copy and paste for historical purposes as Apple has removed all traces of this page from their sites.
+
 # The Post-Production Workflow
 The post-production phase begins with the raw source footage and ends with a completed movie, ready for making distribution copies. As technology evolves, post-production continues to proliferate into an increasing variety of jobs and tasks. Where there was once a single editor who was responsible for the majority of the post-production process, there may now be a whole special effects team, an audio department, a colorist (responsible for color correction), and a number of assistant editors keeping track of all the footage. Final Cut Pro is at the heart of the post-production pipeline, allowing you to organize and assemble media from multiple sources into a finished product.
 
