@@ -59,7 +59,7 @@ A collection of thoughts regarding the current state of the VSE and musings rega
 
 ## Mixed Bag of Codec Issues (FFMPEG)
 * Slippage and sync with certain codecs. Nothing to do with Blender, but more the larger picture of complexity of codecs and FFMPEG.
- * Again tied to above identity crisis. A baseline codec be could be enforced to avoid sync and slippage at a cost of an 'import' phase.
+ * Again tied to above identity crisis. A baseline codec could be enforced to avoid sync and slippage at a cost of an 'import' phase.
 * Despite having a File Browser editor space, interaction with clips is limited. Suggestions of media bins and like discussions pose deeper bodies of work.
 
 # What is the VSE?
