@@ -8,6 +8,6 @@ Interchange formats are vital for offline editing approaches. What do they do?
 # What are some examples of interchanges?
 * [OpenTimelineIO](https://github.com/PixarAnimationStudios/OpenTimelineIO)
 * [Apple Final Cut Pro XML 1.6 (FCP 7.0)](https://developer.apple.com/library/content/documentation/FinalCutProX/Reference/FinalCutProXXMLFormat/Introduction/Introduction.html)
-* Avid FilmScribe XML
+* Avid ALE / FilmScribe XML
 * EDL (CMX3600)
 * Advanced Authoring Format
