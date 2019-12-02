@@ -118,7 +118,7 @@ A gathering of tidbits that relate to some general rules of thumb in post produc
 # Links
 Many of the more solid links to post production pipelines has apparently been lost to bitrot. If anyone has some, please contribute them.
 * [Jeremy Selan's original document that became a Visual Effects Society endorsed exploration of cinematic color.](http://cinematiccolor.com)
-* [Apple's now removed discussion of offline versus online editing.](https://github.com/sobotka/Blender-NLE-NextGen/wiki/Blender-NLE-NextGen)
+* [Apple's now removed discussion of offline versus online editing.](https://github.com/sobotka/Blender-NLE-NextGen/wiki/Archived-Apple-%22About-Offline-and-Online-Editing%22)
 * [Wikipedia's Offline Editing Page](http://en.wikipedia.org/wiki/Offline_editing)
 * [Apple's now removed breakdown of the post production process.](https://github.com/sobotka/Blender-NLE-NextGen/wiki/Archived-Apple-%22The-Post-Production-Workflow%22)
 * [A solid breakdown of round tripping between a grading application and an NLE.](http://www.creativeplanetnetwork.com/dv/news/round-trip-workflows-post-workflows-and-final-cut-pro-x/18114)
